@@ -96,19 +96,39 @@ const addSkillBtn = document.querySelector("#add-skill-btn");
 const skillInput = document.querySelector("#new-skill-input");
 const skillList = document.querySelector("#dynamic-skill-list");
 
+let savedSkills = JSON.parse(localStorage.getItem("userSkills")) || [];
+
+function saveSkillsToStorage() {
+    localStorage.setItem("userSkills", JSON.stringify(savedSkills));
+}
+
+function renderSkill(skillName) {
+    const newLi = document.createElement("li");
+    newLi.textContent = skillName;
+    newLi.style.cursor = "pointer";
+
+    newLi.addEventListener("click", () => {
+        newLi.remove();
+        savedSkills = savedSkills.filter(skill => skill !== skillName);
+        saveSkillsToStorage();
+    });
+
+    skillList.append(newLi);
+}
+
+for (const skill of savedSkills) {
+    renderSkill(skill);
+}
+
 addSkillBtn.addEventListener("click", () => {
-    const skillName = skillInput.value;
+    const skillName = skillInput.value.trim();
 
     if (skillName === "") {
-        alert("กรุณาเพิ่มชื่อวิชาก่อนกดเพิ่มนะครับ!")
+        alert("กรุณาเพิ่มชื่อวิชาก่อนกดเพิ่มนะครับ!");
     } else {
-        const newLi = document.createElement("li");
-        newLi.textContent = skillName;
-        newLi.style.cursor = "pointer";
-        newLi.addEventListener("click", () => {
-            newLi.remove();
-        });
-        skillList.append(newLi);
+        savedSkills.push(skillName);
+        saveSkillsToStorage();
+        renderSkill(skillName);
         skillInput.value = "";
     }
 });
