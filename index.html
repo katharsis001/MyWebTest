@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>My Learning Project</title>
+        <meta name="description" content="คำอธิบายเว็บของคุณสั้นๆ">
+        <link rel="icon" href="https://fav.farm/🚀">
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <!--ข้อมูลโปรไฟล์-->
+        <header class="card">
+            <h1 style="color:royalblue;">Hello. I'm Neil.</h1>
+            <nav>
+                <a href="#goals">เป้าหมายของฉัน</a>
+                <a href="#contact">ติดต่อฉัน</a>
+            </nav>
+            <button id="theme-btn" type="button">🌙 สลับธีมมืด/สว่าง</button>
+            <div class="profile-info">
+            <img src="https://picsum.photos/150" alt="รูปโปรไฟล์ของ Neil">
+            <p>ฉันกำลังหัดเขียนโปรแกรม <span style="color:coral; font-weight:bold;">Frontend Developer</span> เพื่อต้องการที่จะไต่เต้าตัวเองไปให้ถึง
+                <strong>Full Stack Developer</strong>
+                <br>และเป็นที่พึ่งขององค์กร ในอนาคตการทำงานของฉันให้ได้!
+            </p>
+            </div>
+        </header>
+        <!--เป้าหมายการเรียนรู้-->
+        <main id="goals" class="card">
+            <h2>เป้าหมายการเรียนรู้ของฉัน</h2>
+            <ul>
+                <li>Fundamentals & Core Tools</li>
+                <li>Frontend Development</li>
+                <li>Backend Development</li>
+                <li>Databases & ORMs</li>
+                <li>Authentication & Security</li>
+                <li>Testing, DevOps & Cloud</li>
+                <li>AI Integration</li>
+            </ul>
+            <ol>
+                <li>เริ่มต้นปูพื้นฐานเว็บ</li>
+                <li>ฝึกสร้างโปรเจกต์จริง</li>
+                <li>ก้าวสู่ Full Stack Developer</li>
+            </ol>
+            <table>
+                <tr><th>วิชา</th><th>สถานะ</th></tr>
+                <tr><td>HTML</td><td>กำลังเรียน</td></tr>
+                <tr><td>CSS</td><td>รอเรียน</td></tr>
+                <tr><td>Javascript</td><td>รอเรียน</td></tr>
+                <tr><td colspan="2">รวม 3 วิชาหลักสู่ Frontend</td></tr>
+            </table>
+            <h3>เพิ่มวิชาที่อยากเรียนรู้ด้วยตัวเอง: 
+                <small>(คลิกที่วิชาเพื่อลบ)</small>
+            </h3>
+            <input type="text" id="new-skill-input" placeholder="พิมพ์ชื่อวิชาใหม่...">
+            <button id="add-skill-btn" type="button">➕ เพิ่มวิชา</button>
+            <ul id="dynamic-skill-list"></ul>
+            <h3>วิดีโอสร้างแรงบันดาลใจในการเขียนโค้ด</h3>
+            <iframe width="474" height="300" src="https://www.youtube.com/embed/_6HzLIJPH2A" title="You just got RickRolled" allowfullscreen></iframe>
+            <p id="api-task-display">กำลังดึงข้อมูลจากเซิฟเวอร์ภายนอก...</p>
+            <p>ค้นหาข้อมูลเพิ่มเติมได้ที่ ...
+                <a href="https://www.google.com" target="_blank">Google</a>
+            </p>
+        </main>
+        <!--ฟอร์มติดต่อ-->
+        <footer id="contact" class="card">
+            <h2>ส่งข้อความหาฉัน</h2>
+            <form>
+                <label for="fullname">ชื่อของคุณ:</label>
+                <input type="text" id="fullname" required placeholder="พิมพชื่อของคุณที่นี่...">
+                <br>
+                <label for="email">อีเมลของคุณ:</label>
+                <input type="email" id="email" required placeholder="name@example.com">
+                <br>
+                <label for="txtarea">ข้อความ:</label>
+                <br>
+                <textarea id="txtarea" placeholder="พิมพ์ข้อความของคุณที่นี่..."></textarea>
+                <br>
+                <p>เพศ:</p>
+                <input type="radio" id="opt1" name="sex" value="male">
+                <label for="opt1">ชาย</label>
+                <input type="radio" id="opt2" name="sex" value="female">
+                <label for="opt2">หญิง</label>
+                <br>
+                <p>ทักษะที่คุณสนใจเพิ่มเติม (เลือกได้หลายข้อ):</p>
+                <details>
+                    <summary>คลิกเพื่อดูทักษะทั้งหมด</summary>
+                    <input type="checkbox" id="chk1" name="interest" value="html"><label for="chk1">HTML</label>
+                    <input type="checkbox" id="chk2" name="interest" value="css"><label for="chk2">CSS</label>
+                    <input type="checkbox" id="chk3" name="interest" value="javascript"><label for="chk3">Javascript</label>
+                    <input type="checkbox" id="chk4" name="interest" value="typescript"><label for="chk4">Typescript</label>
+                    <input type="checkbox" id="chk7" name="interest" value="python"><label for="chk7">Python</label>
+                    <input type="checkbox" id="chk8" name="interest" value="golang"><label for="chk8">Go</label>
+                    <input type="checkbox" id="chk9" name="interest" value="java"><label for="chk9">Java</label>
+                    <input type="checkbox" id="chk10" name="interest" value="c"><label for="chk10">C</label>
+                    <input type="checkbox" id="chk11" name="interest" value="cpp"><label for="chk11">C++</label>
+                    <input type="checkbox" id="chk12" name="interest" value="csharp"><label for="chk12">C#</label>
+                    <input type="checkbox" id="chk13" name="interest" value="php"><label for="chk13">PHP</label>
+                    <input type="checkbox" id="chk14" name="interest" value="sql"><label for="chk14">SQL</label>
+                    <input type="checkbox" id="chk15" name="interest" value="nosql"><label for="chk15">NoSQL</label>
+                    <input type="checkbox" id="chk16" name="interest" value="redis"><label for="chk16">Redis</label>
+                </details>
+                <br>
+                <label for="level">ระดับพื้นฐานปัจจุบันของคุณ:</label>
+                <select id="level" name="level">
+                    <option value="zero">เริ่มต้นจากศูนย์</option>
+                    <option value="basic">พอมีพื้นฐานบ้าง</option>
+                    <option value="intermediate">พร้อมลุยงานจริง</option>
+                </select>
+                <br>
+                <button id="submit-btn">ส่งข้อมูล</button>
+                <p id="message"></p>
+            </form>
+        </footer>
+    </body>
+</html>
