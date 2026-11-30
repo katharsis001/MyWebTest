@@ -149,12 +149,12 @@ async function fetchOnlineTask() {
     try {
         console.log("⌛ กำลังเริ่มเชื่อมต่อไปยังเซิร์ฟเวอร์ภายนอก...");
 
-        const response = await fetch("https://jsonplaceholder.typicode.com/todos/1");
+        const response = await fetch("http://localhost:3000/");
         const task = await response.json();
 
         console.log("🎉 เชื่อมต่อสำเร็จ! ได้รับข้อมูลแล้ว:", task);
         
-        displayBox.textContent = `📡 ภารกิจจาก Server: "${task.title}" (สถานะ: ${task.completed ? "เสร็จแล้ว" : "รอดำเนินการ"})`;
+        displayBox.textContent = `📡 ข้อมูลจาก Server ของ ${task.name}: ${task.role} (${task.status})`;
         displayBox.style.color = "royalblue";
     } catch (error) {
         console.error("❌ เกิดข้อผิดพลาดในการเชื่อมต่อ:", error);
