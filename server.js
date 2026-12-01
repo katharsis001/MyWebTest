@@ -13,6 +13,10 @@ app.get("/", (req, res) => {
     });
 });
 
+app.get("/hello/:name", (req, res) => {
+    res.json({ message: `สวัสดีครับ คุณ ${req.params.name}! ยินดีต้อนรับสู่ Express API`});
+});
+
 app.listen(3000, () => {
     console.log("🚀 Express Server เริ่มทำงานแล้วที่ http://localhost:3000");
 });
